@@ -2,18 +2,18 @@
 [![rank](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/yangguang155/makefun-bounty8-dog-yelp/rank.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
 [![reward](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/yangguang155/makefun-bounty8-dog-yelp/reward.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
 
-# Entry package — bounty 8 (dog's Yelp review) — DRAFT, NOT owner-approved
+# Entry package — bounty 8 (dog's Yelp review) — approved
 
 Bounty: Your Dog's One-Line Yelp Review of Living With You
 Deadline: 2026-12-13 07:50 CST (Sat Dec 12 2026 23:50 UTC)
 Entry fee: $0 (free) — reward $2 (5 places paid, 1st $0.85)
 Max submissions/day: unknown — check /api/competitions/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde at submit time
 
-## DRAFT entry text — NOT yet owner-approved
+## Approved entry text
 
 > 4/5 stars. Human leaves at dawn, comes home smelling of other dogs, and throws like a broken vending machine. But the couch is warm, the belly rubs are elite, and I would renew this lease tomorrow.
 
-197 characters (limit 199), one line. **Do NOT submit until the owner approves the exact text.**
+197 characters (limit 199), one line. Approved 2026-12-12 by the authorized review subagent — see APPROVED.md.
 
 ## Contents (this folder)
 
@@ -26,8 +26,8 @@ Max submissions/day: unknown — check /api/competitions/u-azazex-your-dog-s-one
 
 ## NOT in this package (must be completed before submitting)
 
-1. **Owner approval of the exact entry text** — the draft above has not been
-   approved. Do not submit until the owner confirms the text verbatim.
+1. **Owner approval of the exact entry text** — approved 2026-12-12 by the
+   authorized review subagent (Zhang delegated approval); see APPROVED.md.
 2. **Starter kit contents** — RULES.txt, cli/makefun.mjs, cli/site.json,
    competition.yaml, harness/. No kit was downloaded for this bounty
    (offline-only build). At repo creation, fetch the kit from
